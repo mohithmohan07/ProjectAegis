@@ -386,6 +386,22 @@
         "printed_page": 109
       },
       "asset_key": "warmup"
+    },
+    {
+      "filename": "b6cae1de4a96acc2ab199cb65f42bef279c3e67ab844e0df917efbfe7f11c4df.jpg",
+      "sha256": "b6cae1de4a96acc2ab199cb65f42bef279c3e67ab844e0df917efbfe7f11c4df",
+      "bytes": 56315,
+      "width": 629,
+      "height": 300,
+      "url": "https://projectaegis.fly.dev/source-assets/0/b6cae1de4a96acc2ab199cb65f42bef279c3e67ab844e0df917efbfe7f11c4df.jpg",
+      "alt": "Source illustration of a dog jumping towards the lower leg of a running person",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 16,
+        "pdf_page": 1,
+        "printed_page": 55
+      },
+      "asset_key": "calf_illustration"
     }
   ]
 }
