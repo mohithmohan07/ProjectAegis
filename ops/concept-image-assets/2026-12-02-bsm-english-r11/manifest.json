@@ -1,0 +1,391 @@
+{
+  "schema": 1,
+  "job_id": 0,
+  "purpose": "Reviewed source-block crops for BSM English R11 concept Info Hubs",
+  "assets": [
+    {
+      "filename": "d3ace4e15c4274ec013d677c1ba988e11340ca4397abbd653b2a3b670edb103b.jpg",
+      "sha256": "d3ace4e15c4274ec013d677c1ba988e11340ca4397abbd653b2a3b670edb103b",
+      "bytes": 203038,
+      "width": 1028,
+      "height": 542,
+      "url": "https://projectaegis.fly.dev/source-assets/0/d3ace4e15c4274ec013d677c1ba988e11340ca4397abbd653b2a3b670edb103b.jpg",
+      "alt": "Warm-up illustration of a dog in a disordered room with two observation questions",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 16,
+        "pdf_page": 1,
+        "printed_page": 55
+      },
+      "asset_key": "warmup"
+    },
+    {
+      "filename": "f8aa062813f24582f3e6772031de61486b452292073b739cb78124ce6c09ad87.jpg",
+      "sha256": "f8aa062813f24582f3e6772031de61486b452292073b739cb78124ce6c09ad87",
+      "bytes": 231098,
+      "width": 988,
+      "height": 922,
+      "url": "https://projectaegis.fly.dev/source-assets/0/f8aa062813f24582f3e6772031de61486b452292073b739cb78124ce6c09ad87.jpg",
+      "alt": "Two illustrated jokes and the create-your-own-joke response space",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 16,
+        "pdf_page": 3,
+        "printed_page": 57
+      },
+      "asset_key": "read_and_enjoy"
+    },
+    {
+      "filename": "6b987d1f6d252ab892f1fa165335c7d69c2d9bf28514595932191b17550bdbda.jpg",
+      "sha256": "6b987d1f6d252ab892f1fa165335c7d69c2d9bf28514595932191b17550bdbda",
+      "bytes": 41227,
+      "width": 838,
+      "height": 218,
+      "url": "https://projectaegis.fly.dev/source-assets/0/6b987d1f6d252ab892f1fa165335c7d69c2d9bf28514595932191b17550bdbda.jpg",
+      "alt": "Printed preposition table with time, place, manner, relation, purpose and direction examples",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 17,
+        "pdf_page": 3,
+        "printed_page": 60
+      },
+      "asset_key": "preposition_table"
+    },
+    {
+      "filename": "e25f98de501ab44887017e19c4502461fa6401c7052b815cf433aa09640c275b.jpg",
+      "sha256": "e25f98de501ab44887017e19c4502461fa6401c7052b815cf433aa09640c275b",
+      "bytes": 115544,
+      "width": 970,
+      "height": 462,
+      "url": "https://projectaegis.fly.dev/source-assets/0/e25f98de501ab44887017e19c4502461fa6401c7052b815cf433aa09640c275b.jpg",
+      "alt": "Diphthong sound examples, a word cloud and the practice instruction",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 17,
+        "pdf_page": 4,
+        "printed_page": 61
+      },
+      "asset_key": "diphthong_practice"
+    },
+    {
+      "filename": "06c882cb17481d0462f1b19f30c9cb089faa3a3a4b8a9631a2effa85f902f89c.jpg",
+      "sha256": "06c882cb17481d0462f1b19f30c9cb089faa3a3a4b8a9631a2effa85f902f89c",
+      "bytes": 218777,
+      "width": 972,
+      "height": 1004,
+      "url": "https://projectaegis.fly.dev/source-assets/0/06c882cb17481d0462f1b19f30c9cb089faa3a3a4b8a9631a2effa85f902f89c.jpg",
+      "alt": "Word-art, travelling-samosa comic and flipbook activities with their source illustrations and follow-up reading prompts",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 18,
+        "pdf_page": 5,
+        "printed_page": 66
+      },
+      "asset_key": "create_and_flipbook"
+    },
+    {
+      "filename": "f90775781c101538daaa1d1da1c435c53e32117681dbed1d5d8508eaf83f7c40.jpg",
+      "sha256": "f90775781c101538daaa1d1da1c435c53e32117681dbed1d5d8508eaf83f7c40",
+      "bytes": 299021,
+      "width": 972,
+      "height": 1168,
+      "url": "https://projectaegis.fly.dev/source-assets/0/f90775781c101538daaa1d1da1c435c53e32117681dbed1d5d8508eaf83f7c40.jpg",
+      "alt": "Tongue-twister examples, intonation practice and consonant sound table",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 19,
+        "pdf_page": 3,
+        "printed_page": 69
+      },
+      "asset_key": "oral_language"
+    },
+    {
+      "filename": "090fc3c5fb0e26c64524ee2aa6094f2d66ef476950ac30506514bf515a73e086.jpg",
+      "sha256": "090fc3c5fb0e26c64524ee2aa6094f2d66ef476950ac30506514bf515a73e086",
+      "bytes": 99335,
+      "width": 978,
+      "height": 466,
+      "url": "https://projectaegis.fly.dev/source-assets/0/090fc3c5fb0e26c64524ee2aa6094f2d66ef476950ac30506514bf515a73e086.jpg",
+      "alt": "Ways of Kindness craft instructions and a Helping Hands Wall example",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 20,
+        "pdf_page": 3,
+        "printed_page": 72
+      },
+      "asset_key": "helping_hands"
+    },
+    {
+      "filename": "6128d1b9f90d1f2d03163d8bf7014e8e98223fe9d5aae2332e024fee18d2e061.jpg",
+      "sha256": "6128d1b9f90d1f2d03163d8bf7014e8e98223fe9d5aae2332e024fee18d2e061",
+      "bytes": 58696,
+      "width": 920,
+      "height": 344,
+      "url": "https://projectaegis.fly.dev/source-assets/0/6128d1b9f90d1f2d03163d8bf7014e8e98223fe9d5aae2332e024fee18d2e061.jpg",
+      "alt": "Rabindranath Tagore research diagram naming birth, books, poems, notable work and types of literary work",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 21,
+        "pdf_page": 3,
+        "printed_page": 75
+      },
+      "asset_key": "tagore_research"
+    },
+    {
+      "filename": "00cb053cb5e258a5d4680a20e64f3866e80ac5eae7df47667af5fb2970e5350a.jpg",
+      "sha256": "00cb053cb5e258a5d4680a20e64f3866e80ac5eae7df47667af5fb2970e5350a",
+      "bytes": 96956,
+      "width": 972,
+      "height": 336,
+      "url": "https://projectaegis.fly.dev/source-assets/0/00cb053cb5e258a5d4680a20e64f3866e80ac5eae7df47667af5fb2970e5350a.jpg",
+      "alt": "Full textbook metaphor definition and root-of-penury example",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 21,
+        "pdf_page": 3,
+        "printed_page": 75
+      },
+      "asset_key": "metaphor_box"
+    },
+    {
+      "filename": "eb14dd7b47da15b78085365e86e0a8ab528197501aa7ab2058fa6f0c85de2f5d.jpg",
+      "sha256": "eb14dd7b47da15b78085365e86e0a8ab528197501aa7ab2058fa6f0c85de2f5d",
+      "bytes": 229325,
+      "width": 972,
+      "height": 782,
+      "url": "https://projectaegis.fly.dev/source-assets/0/eb14dd7b47da15b78085365e86e0a8ab528197501aa7ab2058fa6f0c85de2f5d.jpg",
+      "alt": "Comb riddles, hair-care product pictures and a biography versus autobiography comparison table",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 22,
+        "pdf_page": 1,
+        "printed_page": 76
+      },
+      "asset_key": "warmup"
+    },
+    {
+      "filename": "73acf88760cb86e00b40f231847a143fd47ca0ea23cbfd8af2ab4667f80a316c.jpg",
+      "sha256": "73acf88760cb86e00b40f231847a143fd47ca0ea23cbfd8af2ab4667f80a316c",
+      "bytes": 275884,
+      "width": 780,
+      "height": 912,
+      "url": "https://projectaegis.fly.dev/source-assets/0/73acf88760cb86e00b40f231847a143fd47ca0ea23cbfd8af2ab4667f80a316c.jpg",
+      "alt": "Podcast definition, reasons to listen, topic choices and reflection prompts with icons",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 22,
+        "pdf_page": 5,
+        "printed_page": 80
+      },
+      "asset_key": "podcast_hub"
+    },
+    {
+      "filename": "97d2de39273dfebb717b61f722876416381cb882b77833af770fcf95f1d270d8.jpg",
+      "sha256": "97d2de39273dfebb717b61f722876416381cb882b77833af770fcf95f1d270d8",
+      "bytes": 23468,
+      "width": 1046,
+      "height": 172,
+      "url": "https://projectaegis.fly.dev/source-assets/0/97d2de39273dfebb717b61f722876416381cb882b77833af770fcf95f1d270d8.jpg",
+      "alt": "The four-branch qualities diagram headed Qualities of Kareena Thapa.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 23,
+        "pdf_page": 2,
+        "printed_page": 82
+      },
+      "asset_key": "qualities"
+    },
+    {
+      "filename": "328ffdfba6a07f507ba0611813f99b448a2fe308f4d6e108258cebed9cbcdfc7.jpg",
+      "sha256": "328ffdfba6a07f507ba0611813f99b448a2fe308f4d6e108258cebed9cbcdfc7",
+      "bytes": 110835,
+      "width": 1012,
+      "height": 482,
+      "url": "https://projectaegis.fly.dev/source-assets/0/328ffdfba6a07f507ba0611813f99b448a2fe308f4d6e108258cebed9cbcdfc7.jpg",
+      "alt": "Exercise 6 instruction and the complete letter grid for finding words from the news report.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 23,
+        "pdf_page": 3,
+        "printed_page": 83
+      },
+      "asset_key": "word_grid"
+    },
+    {
+      "filename": "3c367b55feb7852bbd642e3583d7859c6751a9b5bbb1f5bfde7abe389aec1c4e.jpg",
+      "sha256": "3c367b55feb7852bbd642e3583d7859c6751a9b5bbb1f5bfde7abe389aec1c4e",
+      "bytes": 285436,
+      "width": 1036,
+      "height": 1200,
+      "url": "https://projectaegis.fly.dev/source-assets/0/3c367b55feb7852bbd642e3583d7859c6751a9b5bbb1f5bfde7abe389aec1c4e.jpg",
+      "alt": "Complete Supportive Friends warm-up with two riddles, friendship sentence shapes, supplied examples and word-building task.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 24,
+        "pdf_page": 1,
+        "printed_page": 84
+      },
+      "asset_key": "warmup"
+    },
+    {
+      "filename": "9ef3a86689b669f9e2bf1537454bbed66a9a13225f0b22c875888db88bfc164f.jpg",
+      "sha256": "9ef3a86689b669f9e2bf1537454bbed66a9a13225f0b22c875888db88bfc164f",
+      "bytes": 85441,
+      "width": 1012,
+      "height": 468,
+      "url": "https://projectaegis.fly.dev/source-assets/0/9ef3a86689b669f9e2bf1537454bbed66a9a13225f0b22c875888db88bfc164f.jpg",
+      "alt": "Complete suffix-spin task: twelve base words, eight labelled suffix sectors and the prefix-spin extension.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 24,
+        "pdf_page": 4,
+        "printed_page": 87
+      },
+      "asset_key": "suffix_spin"
+    },
+    {
+      "filename": "dec2edaafd80756ffd6fbe9b73aacf6846302c2b71ee50d34354a69d5830c73e.jpg",
+      "sha256": "dec2edaafd80756ffd6fbe9b73aacf6846302c2b71ee50d34354a69d5830c73e",
+      "bytes": 171366,
+      "width": 1056,
+      "height": 616,
+      "url": "https://projectaegis.fly.dev/source-assets/0/dec2edaafd80756ffd6fbe9b73aacf6846302c2b71ee50d34354a69d5830c73e.jpg",
+      "alt": "Complete Songs of the Soil warm-up with the festival question and four pictured musical instruments with answer spaces.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 27,
+        "pdf_page": 1,
+        "printed_page": 95
+      },
+      "asset_key": "warmup"
+    },
+    {
+      "filename": "6ce26f0e47d41faf8b791b36275fcf99c1b67a1e6076f8227ffa1a376717cda6.jpg",
+      "sha256": "6ce26f0e47d41faf8b791b36275fcf99c1b67a1e6076f8227ffa1a376717cda6",
+      "bytes": 103239,
+      "width": 1056,
+      "height": 500,
+      "url": "https://projectaegis.fly.dev/source-assets/0/6ce26f0e47d41faf8b791b36275fcf99c1b67a1e6076f8227ffa1a376717cda6.jpg",
+      "alt": "Complete dance-form word-search grid, instruction and the musical-instrument crossword extension.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 27,
+        "pdf_page": 4,
+        "printed_page": 98
+      },
+      "asset_key": "dance_grid"
+    },
+    {
+      "filename": "8d0ba0ceae7207fefaba23cc04e12491f41b74f0bea46224f265290eab0028fe.jpg",
+      "sha256": "8d0ba0ceae7207fefaba23cc04e12491f41b74f0bea46224f265290eab0028fe",
+      "bytes": 80043,
+      "width": 1056,
+      "height": 360,
+      "url": "https://projectaegis.fly.dev/source-assets/0/8d0ba0ceae7207fefaba23cc04e12491f41b74f0bea46224f265290eab0028fe.jpg",
+      "alt": "Complete Exercise 6 paragraph task and six-branch web of folk-song purposes.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 27,
+        "pdf_page": 4,
+        "printed_page": 98
+      },
+      "asset_key": "importance_web"
+    },
+    {
+      "filename": "ecd056cb72b1e05d642fe8ace6d32a0a8e30869dc4700e804ac447295d7030b3.jpg",
+      "sha256": "ecd056cb72b1e05d642fe8ace6d32a0a8e30869dc4700e804ac447295d7030b3",
+      "bytes": 238198,
+      "width": 1010,
+      "height": 816,
+      "url": "https://projectaegis.fly.dev/source-assets/0/ecd056cb72b1e05d642fe8ace6d32a0a8e30869dc4700e804ac447295d7030b3.jpg",
+      "alt": "Complete four-part folk-song project with the craft instrument illustrations and both Do You Know information boxes.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 27,
+        "pdf_page": 5,
+        "printed_page": 99
+      },
+      "asset_key": "project_info"
+    },
+    {
+      "filename": "6187a029aa67d576be63127eafe5b6c4c20da135d3cedb04ba003d8ff9097be0.jpg",
+      "sha256": "6187a029aa67d576be63127eafe5b6c4c20da135d3cedb04ba003d8ff9097be0",
+      "bytes": 462956,
+      "width": 1036,
+      "height": 1500,
+      "url": "https://projectaegis.fly.dev/source-assets/0/6187a029aa67d576be63127eafe5b6c4c20da135d3cedb04ba003d8ff9097be0.jpg",
+      "alt": "Influential-women portrait collage and the complete five-question warm-up with choices and research/presentation instruction.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 28,
+        "pdf_page": 1,
+        "printed_page": 100
+      },
+      "asset_key": "warmup"
+    },
+    {
+      "filename": "3c84f3a27d9d5bb805e7bc471f444c883c489a124026f07fefcf565d5a9017c9.jpg",
+      "sha256": "3c84f3a27d9d5bb805e7bc471f444c883c489a124026f07fefcf565d5a9017c9",
+      "bytes": 512518,
+      "width": 972,
+      "height": 1394,
+      "url": "https://projectaegis.fly.dev/source-assets/0/3c84f3a27d9d5bb805e7bc471f444c883c489a124026f07fefcf565d5a9017c9.jpg",
+      "alt": "Complete first comic page, preserving every panel, speech bubble and the opening narrative caption.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 28,
+        "pdf_page": 2,
+        "printed_page": 101
+      },
+      "asset_key": "comic_1"
+    },
+    {
+      "filename": "e5312b5d04fc364847e711a7c60115580bda3b0ff91297c19b7c5bddefc2abeb.jpg",
+      "sha256": "e5312b5d04fc364847e711a7c60115580bda3b0ff91297c19b7c5bddefc2abeb",
+      "bytes": 477236,
+      "width": 908,
+      "height": 1372,
+      "url": "https://projectaegis.fly.dev/source-assets/0/e5312b5d04fc364847e711a7c60115580bda3b0ff91297c19b7c5bddefc2abeb.jpg",
+      "alt": "Complete second comic page, preserving every panel, speech bubble, final caption and author credit.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 28,
+        "pdf_page": 3,
+        "printed_page": 102
+      },
+      "asset_key": "comic_2"
+    },
+    {
+      "filename": "20765e3f67bd0063524297d4e6f375dd2f7a0978876ca19c1aff940c729640fd.jpg",
+      "sha256": "20765e3f67bd0063524297d4e6f375dd2f7a0978876ca19c1aff940c729640fd",
+      "bytes": 97237,
+      "width": 1056,
+      "height": 496,
+      "url": "https://projectaegis.fly.dev/source-assets/0/20765e3f67bd0063524297d4e6f375dd2f7a0978876ca19c1aff940c729640fd.jpg",
+      "alt": "Complete Clever Boy warm-up with the five-branch clever noun web and qualities question.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 29,
+        "pdf_page": 1,
+        "printed_page": 105
+      },
+      "asset_key": "warmup"
+    },
+    {
+      "filename": "6bfbf6170e648e54cdad6866245f0733260c09e353a0f692b7ce41eb4eafd015.jpg",
+      "sha256": "6bfbf6170e648e54cdad6866245f0733260c09e353a0f692b7ce41eb4eafd015",
+      "bytes": 162835,
+      "width": 1056,
+      "height": 586,
+      "url": "https://projectaegis.fly.dev/source-assets/0/6bfbf6170e648e54cdad6866245f0733260c09e353a0f692b7ce41eb4eafd015.jpg",
+      "alt": "Complete Imaginary Conversation warm-up with the scientist question and past/present table for five areas.",
+      "source": {
+        "title": "BSM Grade 6 English textbook",
+        "chapter": 30,
+        "pdf_page": 1,
+        "printed_page": 109
+      },
+      "asset_key": "warmup"
+    }
+  ]
+}
