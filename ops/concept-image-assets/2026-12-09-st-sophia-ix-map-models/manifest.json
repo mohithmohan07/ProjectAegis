@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "job_id": 0,
+  "offline_authoring": true,
+  "assets": [
+    {
+      "asset_id": "india_lothal_model",
+      "sha256": "5756767d15dba0d1846b74dc9d5dafb04a080d0f8c3ffac3fc5c264452cc7182",
+      "filename": "5756767d15dba0d1846b74dc9d5dafb04a080d0f8c3ffac3fc5c264452cc7182.jpg",
+      "width": 1050,
+      "height": 1323,
+      "bytes": 149562,
+      "url": "https://projectaegis.fly.dev/source-assets/0/5756767d15dba0d1846b74dc9d5dafb04a080d0f8c3ffac3fc5c264452cc7182.jpg"
+    },
+    {
+      "asset_id": "india_rakhigarhi_model",
+      "sha256": "485cde158dab2c50377844eb68e0b700f963b588c0adb52c126c90fb9dd464ca",
+      "filename": "485cde158dab2c50377844eb68e0b700f963b588c0adb52c126c90fb9dd464ca.jpg",
+      "width": 1050,
+      "height": 1323,
+      "bytes": 154756,
+      "url": "https://projectaegis.fly.dev/source-assets/0/485cde158dab2c50377844eb68e0b700f963b588c0adb52c126c90fb9dd464ca.jpg"
+    }
+  ]
+}
