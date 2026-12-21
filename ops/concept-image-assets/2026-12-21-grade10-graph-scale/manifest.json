@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "job_id": 0,
+  "assets": [
+    {
+      "filename": "f2b53ba1b2ffa247f90291ad70b0bc57f172a860cd5e6b7f06d8c3882e2cabcb.jpg",
+      "sha256": "f2b53ba1b2ffa247f90291ad70b0bc57f172a860cd5e6b7f06d8c3882e2cabcb",
+      "bytes": 402812,
+      "url": "https://projectaegis.fly.dev/source-assets/0/f2b53ba1b2ffa247f90291ad70b0bc57f172a860cd5e6b7f06d8c3882e2cabcb.jpg"
+    },
+    {
+      "filename": "5efb0d42bc67c00cb5f6952a6bd24031707d36a67448e40883cbaaed7d19ad09.jpg",
+      "sha256": "5efb0d42bc67c00cb5f6952a6bd24031707d36a67448e40883cbaaed7d19ad09",
+      "bytes": 274351,
+      "url": "https://projectaegis.fly.dev/source-assets/0/5efb0d42bc67c00cb5f6952a6bd24031707d36a67448e40883cbaaed7d19ad09.jpg"
+    },
+    {
+      "filename": "1cee07d04032e0f0c2cf6f4aa87ba7ed32d8e75e23c07ed624a4df3df0ba407e.jpg",
+      "sha256": "1cee07d04032e0f0c2cf6f4aa87ba7ed32d8e75e23c07ed624a4df3df0ba407e",
+      "bytes": 411693,
+      "url": "https://projectaegis.fly.dev/source-assets/0/1cee07d04032e0f0c2cf6f4aa87ba7ed32d8e75e23c07ed624a4df3df0ba407e.jpg"
+    }
+  ]
+}
